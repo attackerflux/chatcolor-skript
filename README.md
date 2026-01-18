@@ -4,8 +4,13 @@ ALL CREDIT TO spacebay_ ON DISCORD.
 ## **Required Plugins:**
 
 * ### **LPC**
-* ### **PlaceHolderAPI**
-* ### **ATTACHED EXPANSION**
+* ### **PlaceholderAPI**
+
+
+
+### PlaceholderAPI configuration:
+
+* ###### Add file "Expansion-Skippi\_NOjwlyx.jar" into **plugins > PlaceholderAPI > expansions** in your server
 
 
 
